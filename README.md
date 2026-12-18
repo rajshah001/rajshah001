@@ -29,6 +29,17 @@ AWS Community Builder focused on shipping faster, eliminating operational toil, 
 - **Cloud security tooling:** Wiz, Prisma Cloud, Prowler, Trivy, TruffleHog, and Black Duck
 - **AI & MCP security:** security tooling and hardening for MCP servers and AI agents
 
+## Featured Open-Source Projects
+
+| Project | Focus | Repository |
+| --- | --- | --- |
+| **mcp-guard** | Static & config security scanner for MCP servers and AI agent configs (15 rules, SARIF 2.1.0, GitHub Action) | [rajshah001/mcp-guard](https://github.com/rajshah001/mcp-guard) |
+| **terraform-aws-devsecops-baseline** | Pure-HCL OpenTofu & Terraform AWS security baseline modules with repo-scoped GitHub Actions OIDC | [rajshah001/terraform-aws-devsecops-baseline](https://github.com/rajshah001/terraform-aws-devsecops-baseline) |
+| **tfplan-guard** | Zero-dependency CI guardrail inspecting `terraform` / `tofu show -json` plans to block risky AWS changes before merge | [rajshah001/tfplan-guard](https://github.com/rajshah001/tfplan-guard) |
+| **eks-pulse** | Offline EKS cluster security posture, RBAC, and operational health analyzer | [rajshah001/eks-pulse](https://github.com/rajshah001/eks-pulse) |
+
+*(Additional cloud security utilities: [iam-trust-lens](https://github.com/rajshah001/iam-trust-lens) and [aws-config-to-opentofu-demo](https://github.com/rajshah001/aws-config-to-opentofu-demo).)*
+
 ## Open-Source Contributions
 
 | Pull Request | Description | Status |
